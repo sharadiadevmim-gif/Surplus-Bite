@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="SurplusBite Logo">
+  <!-- Upper half: Deep forest green -->
+  <path d="M 76 20 H 35 A 15 15 0 0 0 35 50 H 50" stroke="#0f3d2e" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
+  <!-- Lower half: Fresh emerald green -->
+  <path d="M 50 50 H 65 A 15 15 0 0 1 65 80 H 24" stroke="#2f8f5b" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>
